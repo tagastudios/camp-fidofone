@@ -1,0 +1,15 @@
+{
+  "short_name": "FidoFone",
+  "name": "Video Calls by Camp Canine",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0abab8",
+  "background_color": "#253a3b"
+}

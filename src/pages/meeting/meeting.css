@@ -1,0 +1,81 @@
+.meeting.wrapper {
+  background: #253a3b;
+  height: 100%;
+}
+
+video {
+  max-width: unset;
+}
+
+.meeting .ag-header {
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ag-header-lead {
+  font-size: 16px;
+  line-height: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.meeting .ag-header-msg {
+  font-size: 1.2rem;
+}
+
+.meeting .ag-header-msg span {
+  font-weight: 700;
+  color: #0eb8b6;
+}
+
+.meeting .ag-footer {
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.meeting .ag-main {
+  position: relative;
+}
+
+/* .meeting .ag-footer :first-child {
+  margin-right: 80px;
+} */
+
+.header-logo {
+  width: auto;
+  height: 35px;
+  padding: 0 10px;
+}
+
+.ag-container {
+  width: calc(100% - 60px);
+  height: 100%;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+@media screen and (max-width: 480px) {
+  .meeting .ag-footer {
+    font-size: 0.8rem;
+  }
+
+  .meeting .ag-header-msg,
+  .meeting .login-title {
+    font-size: 0.9rem;
+  }
+
+  .meeting .header-logo {
+    width: 50%;
+    height: auto;
+  }
+
+  .meeting .ag-footer div {
+    margin-top: -10px;
+  }
+}
