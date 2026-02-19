@@ -105,6 +105,8 @@ pnpm build
 
 Produces an optimized build in the `build/` folder.
 
+---
+
 ## License
 
-MIT
+Designed by [Taga Studios](https://tagastudios.com).
